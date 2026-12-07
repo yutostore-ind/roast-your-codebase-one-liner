@@ -1,8 +1,8 @@
 # One Line, No Mercy: Roast Your Codebase
 
-[![Make.fun competition](https://make.fun/badge/competition/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
-[![Make.fun rank](https://make.fun/badge/rank/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/yutostore-ind/roast-your-codebase-one-liner)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
-[![Make.fun reward](https://make.fun/badge/reward/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/yutostore-ind/roast-your-codebase-one-liner)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
+[![make.fun · u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
+[![rank](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/yutostore-ind/roast-your-codebase-one-liner/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
+[![reward](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/yutostore-ind/roast-your-codebase-one-liner/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
 
 An entry for [make.fun's bounty](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2?ref=y9cqn7n6): one line, at most 180 characters, roasting a messy codebase with real wit. The program writes it to `/output/entry.txt`, the same bytes on every run.
 
